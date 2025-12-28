@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Software developer | Ganesh</title>
+</head>
+
+<body>
+  <nav>
+    <div class="nav__bar">
+      <a href="#"><span class="logo nav__logo">Ganesh's</span> portfolio</a>
+      <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-3-line"></i>
+      </div>
+    </div>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Skills</a></li>
+      <li><a href="#portfolio">Certificates</a></li>
+      <li><a href="#contact" class="btn">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn__large">Contact</a>
+  </nav>
+  <header class="section__container header__container" id="home">
+    <div class="header__image">
+      <img src="assets/header2.jpg" alt="header" />
+    </div>
+    <div class="header__content">
+      <div>
+        <h1>Ganesh<br />Software<br />Developer</h1>
+      </div>
+      <p class="section__description">
+        <b>BTech CSE Student | Aspiring Software Engineer</b><br>
+        I am a third-year Computer Science and Engineering student with a strong interest in software development and
+        problem-solving. I enjoy building practical projects, strengthening my fundamentals in computer science, and
+        continuously improving my coding skills.
+
+      </p>
+      <div class="header__btn">
+        <button class="btn">Hire Me Now</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section__container about__container" id="about">
+    <div class="about__image">
+      <img src="assets/bg.png" alt="bg" class="about__bg-1" />
+      <img src="assets/bg.png" alt="bg" class="about__bg-2" />
+      <img src="assets/about1.jpg" alt="about" class="about__img" />
+    </div>
+    <div class="about__content">
+      <h2 class="section__header">Bit About Me</h2>
+      <p class="section__description">
+        I am a third-year BTech Computer Science and Engineering student focused on building a strong
+        foundation in core computer science subjects and practical software development. My technical interests include
+        software development, data structures and algorithms, web development, and database management systems, and I
+        enjoy applying conceptual knowledge to build efficient and scalable solutions. My goal is to secure a software
+        engineering internship to gain real-world experience and grow as a developer, with a long-term aspiration of
+        working as a Software Development Engineer (SDE). Currently, I am actively improving my problem-solving skills
+        through DSA practice while working on hands-on projects to strengthen my practical understanding of core CS
+        concepts.
+      </p>
+      <div class="about__btn">
+        <button class="btn">Download CV</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section__container service__container" id="service">
+    <h2 class="section__header">My skills</h2>
+    <div class="service__grid">
+      <div class="service__card">
+        <span><i class="ri-window-fill"></i></span>
+        <h4>Languages</h4>
+        <p>
+          C / C++ / Python / Java / Javascript
+        </p>
+      </div>
+      <div class="service__card">
+        <span><i class="ri-store-line"></i></span>
+        <h4>Web tech stack</h4>
+        <p>
+          HTML, CSS, JavaScript
+          React, Node.js , express.js , mongodb
+        </p>
+      </div>
+      <div class="service__card">
+        <span><i class="ri-smartphone-line"></i></span>
+        <h4>Core CS</h4>
+        <p>
+          DSA,
+          DBMS,
+          Operating Systems,
+          Computer Networks
+        </p>
+      </div>
+      <div class="service__card">
+        <span><i class="ri-share-fill"></i></span>
+        <h4>Tools</h4>
+        <p>
+          Git & GitHub<br>
+          VS Code<br>
+          Linux
+        </p>
+      </div>
+      <div class="service__card">
+        <span><i class="ri-seo-line"></i></span>
+        <h4>Coding platforms</h4>
+        <p>
+          Leetcode (50+ questions)<br>
+          Geeksforgeeks
+        </p>
+      </div>
+    
+    </div>
+  </section>
+
+  <section class="section__container portfolio__container" id="portfolio">
+    <h2 class="section__header">Academic details</h2>
+    <p class="section__description">
+      Bachelor of Technology (BTech) – Computer Science and Engineering
+      Narula Institute of Technology, MAKAUT
+      2025 – Present | CGPA: 7.8/10
+    </p>
+  </section>
+
+  <section class="section__container portfolio__container " id="Certificates">
+    <h2 class="section__header">Certificates</h2>
+    <section class="certificate_container">
+      <img src="assets/certficate1.png" alt="certificate1">
+      <img src="assets/certficate2.png" alt="certificate2">
+      <img src="assets/certificate3.png" alt="certificate3">
+    </section>
+
+  </section>
+
+  <section class="section__container contact__container" id="contact">
+    <div class="logo">G</div>
+    <h2 class="section__header">Let's Talk With Me!</h2>
+    <p class="section__description">
+      An open invitation to connect and exploring collaborative opportunities.
+      Email :- sk6200130805@gmail.com
+    </p>
+    <div class="contact__socials">
+      <a href="https://www.linkedin.com/in/ganesh-prasad-1aa640287/" target="_blank"target="_blank" title="LinkedIn">
+        <i class="ri-linkedin-fill" ></i>
+      </a>
+      <a href="https://github.com/shubham3625j" target="_blank" title="GitHub">
+        <i class="ri-github-fill"></i>
+      </a>
+      <a href="https://leetcode.com/u/shubham_vermaaa/" target="_blank" title="LeetCode">
+        <i class="ri-code-line"></i>
+      </a>
+    </div>
+  </section>
+  
+
+  <div class="image-modal" id="imageModal">
+    <img id="modalImg">
+  </div>
+
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
